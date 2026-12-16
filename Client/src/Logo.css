@@ -1,0 +1,47 @@
+
+.sm-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sm-brand-logo {
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.sm-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.sm-brand-text strong {
+  color: #17345f;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.sm-brand-text span {
+  color: #71819b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .sm-brand {
+    gap: 8px;
+  }
+
+  .sm-brand-text strong {
+    font-size: 15px;
+  }
+
+  .sm-brand-text span {
+    font-size: 11px;
+  }
+}
